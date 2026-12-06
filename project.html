@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Проект Бегматова Руслана." />
+    <meta name="theme-color" content="#f5f4ef" />
+    <title>Проект — Бегматов Руслан</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="project.css" />
+    <script src="app.js?v=3" defer></script>
+    <script src="project.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header project-header">
+      <a class="brand" href="projects.html" aria-label="Ко всем проектам">
+        <span class="brand-mark" id="site-mark">—</span>
+        <span id="site-name">Проекты<br /><span class="brand-role">Бегматов Руслан</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span class="sr-only">Открыть меню</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Навигация по проекту">
+        <a href="#top">О проекте</a>
+        <a href="#experience" id="site-nav-middle">Подробнее</a>
+        <a class="nav-cta" href="#contact" id="site-nav-cta">Связаться <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main id="project-root" class="project-site section-wrap" aria-live="polite"></main>
+
+    <footer class="site-footer section-wrap project-footer">
+      <a class="brand footer-brand" href="projects.html"><span class="brand-mark">б.</span><span>Все проекты</span></a>
+      <span>Демо-проект · <span id="year"></span></span>
+      <a href="#top" class="back-top">Наверх ↑</a>
+    </footer>
+  </body>
+</html>
