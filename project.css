@@ -68,8 +68,11 @@ body[data-project-site="takt"] { --project-surface:#f3e6c8;--project-shape:#f4bb
 .stay-booking .booking-total { border-color:#aab3a8; }
 .stay-booking .booking-total strong { color:#41664e; }
 .stay-booking > button,.class-booking > button { color:white;background:#334b42; }
-.class-slots { display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin:15px 0; }
+.class-slots { display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px;margin:15px 0; }
+.class-slots label { min-width:0; }
+.class-slots select { width:100%; }
 .class-booking { background:#f8f0d9;border:1px solid #e8d99d; }
+.noma-place img { display:block;max-width:100%;height:auto; }
 .northstar-size-label { display:flex;align-items:center;gap:10px;margin-top:12px;color:var(--muted);font-size:9px; }
 .northstar-size-label select { padding:6px 9px;border:1px solid #b9c1b3;border-radius:5px;color:var(--ink);background:#fff;font:10px "DM Sans",sans-serif; }
 .northstar-add { width:100%;margin-top:10px;padding:10px;border:1px solid var(--project-accent);border-radius:25px;color:var(--project-accent);background:transparent;cursor:pointer;font-size:9px; }
@@ -422,6 +425,7 @@ body[data-project-site="oko"] .project-hero--shop .project-hero-copy { border-ra
   .project-stats { grid-template-columns: 1fr 1fr 1fr; }
   .project-stat strong { font-size: 17px; }
   .project-stat span { font-size: 8px; }
+  .class-slots { grid-template-columns:minmax(0,1fr); }
 }
 .project-site { padding-top: 40px; padding-bottom: 90px; }
 body[data-project-site="aster"] { --project-surface:#171820;--project-shape:#323544;--project-accent:#b7ff4a;--project-ink:#f7f8f5;--ink:#f1f2ed;--muted:#9296a3; }
