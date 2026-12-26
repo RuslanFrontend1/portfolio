@@ -20,12 +20,13 @@
     <script src="contact.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">К содержанию</a>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Бегматов Руслан — на главную">
-        <span class="brand-mark">б.</span>
+        <span class="brand-mark">R.</span>
         <span>Бегматов Руслан<br /><span class="brand-role">веб-дизайн · разработка</span></span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span class="sr-only">Открыть меню</span>
       </button>
       <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
@@ -36,7 +37,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="hero section-wrap" id="home">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot"></span> Начинающий дизайнер и разработчик</p>
@@ -66,7 +67,7 @@
         <div class="section-heading">
           <div>
             <p class="eyebrow">20 концептов и готовый проект</p>
-            <h2>Избранные<br />проекты<span class="heading-dot">.</span></h2>
+            <h2>Мои<br />проекты<span class="heading-dot">.</span></h2>
           </div>
           <p class="section-intro">У каждого проекта свой характер,<br />своя тема и своя история.</p>
         </div>
@@ -176,17 +177,13 @@
         </form>
         <div class="contact-bottom">
           <p>Обычно отвечаю в течение одного рабочего дня.</p>
-          <div class="social-links">
-            <a href="https://t.me/" target="_blank" rel="noreferrer">Telegram ↗</a>
-            <a href="https://www.behance.net/" target="_blank" rel="noreferrer">Behance ↗</a>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          </div>
+          <p class="contact-hint">Форма подготовит сообщение — останется скопировать его и отправить.</p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer section-wrap">
-      <a class="brand footer-brand" href="#home"><span class="brand-mark">б.</span><span>Бегматов Руслан</span></a>
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">R.</span><span>Бегматов Руслан</span></a>
       <span>Сделано с вниманием к деталям © <span id="year"></span></span>
       <a href="#home" class="back-top">Наверх ↑</a>
     </footer>
